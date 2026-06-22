@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CovidTracker/static/css/main.392a42f6.css",
+    "main.js": "/CovidTracker/static/js/main.b017bfa3.js",
+    "index.html": "/CovidTracker/index.html",
+    "main.392a42f6.css.map": "/CovidTracker/static/css/main.392a42f6.css.map",
+    "main.b017bfa3.js.map": "/CovidTracker/static/js/main.b017bfa3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.392a42f6.css",
+    "static/js/main.b017bfa3.js"
+  ]
+}
